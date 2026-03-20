@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    @apply antialiased selection:bg-[#F27D26] selection:text-white;
+  }
+}
+
+/* Custom scrollbar for a technical feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-[#E4E3E0];
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-[#141414] rounded-full border-2 border-[#E4E3E0];
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-[#F27D26];
+}
+
+/* Markdown styling */
+.prose h3 {
+  @apply text-xl font-bold mt-8 mb-4 border-b border-[#141414]/10 pb-2;
+}
+
+.prose p {
+  @apply mb-4 leading-relaxed;
+}
+
+.prose ul {
+  @apply list-disc list-inside mb-6 space-y-2;
+}
+
+.prose strong {
+  @apply font-bold text-[#141414];
+}
